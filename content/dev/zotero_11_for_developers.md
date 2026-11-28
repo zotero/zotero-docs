@@ -30,6 +30,8 @@ The `dev` channel has been paused. Use [Zotero 11 beta builds](/support/beta_bui
 
 After confirming that your plugin is compatible, update `strict_max_version` in your manifest.json to `11.*`. If no changes are required, you can simply update `strict_max_version` in your plugin's update manifest without releasing a new version.
 
+Don't declare a higher maximum version. In the near future, a plugin that declares compatibility with a version of Zotero that isn't yet available for plugin testing, or that doesn't declare a maximum version at all (e.g., `*`), will be disabled. We announce on the [dev list](https://groups.google.com/g/zotero-dev) when a new version is feature-frozen and ready for compatibility testing.
+
 Note that beta, dev, and source builds no longer enforce `strict_max_version`, either at install time or for updates, so you can test a plugin with a lower max version on one of those builds without modifying it. Stable builds still enforce it.
 
 ## Multiple Windows and Library Tabs
