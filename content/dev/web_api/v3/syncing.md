@@ -13,7 +13,7 @@ In addition to standard object metadata (item field values, group names, etc.), 
 -   A version number for metadata for each group
 -   A version number for each library
 -   A version number and a boolean `synced` flag for each syncable object
--   A list of downloaded objects that could not be processed and should be requested explicitly regardless of their remote version number (optional; see [Handling save errors](#Handling save errors) for details)
+-   A list of downloaded objects that could not be processed and should be requested explicitly regardless of their remote version number (optional; see [Handling save errors](#handling_save_errors) for details)
 
 ## Version Numbers
 
@@ -35,7 +35,7 @@ The `If-Modified-Since-Version` request header can be used to efficiently check 
 
 #### If-Unmodified-Since-Version
 
-The `If-Unmodified-Since-Version` request header is used to ensure that existing data won't be overwritten by a client with out-of-date data. All write requests that modify existing objects must include either the `If-Unmodified-Since-Version: <version>` header or a [#JSON version property](#JSON version property) for each object. If both are omitted, the API will return a `428 Precondition Required`.
+The `If-Unmodified-Since-Version` request header is used to ensure that existing data won't be overwritten by a client with out-of-date data. All write requests that modify existing objects must include either the `If-Unmodified-Since-Version: <version>` header or a [#JSON version property](#json_version_property) for each object. If both are omitted, the API will return a `428 Precondition Required`.
 
 For write requests to multi-object endpoints such as `<userOrGroupPrefix>/items`, the API will return `412 Precondition Failed` if the library has been modified since the passed version. For write requests to single-object endpoints such as `<userOrGroupPrefix>/items/<itemKey>`, the API will return a `412` if the object has been modified since the passed version.
 
@@ -51,7 +51,7 @@ Clients should generally use `If-Unmodified-Since-Version` for multi-object requ
 
 If included in JSON submitted back to the API, the JSON version property will behave equivalently to a single-object `If-Unmodified-Since-Version`: if the object has been modified since the specified version, the API will return a `412 Precondition Failed`. When writing objects that include object keys, either the request must include `If-Unmodified-Since-Version` or each object must include the JSON version property. When writing new objects with an object key in a request without `If-Unmodified-Since-Version`, use the special version 0 to indicate that the objects should not yet exist on the server.
 
-While `If-Unmodified-Since-Version` and the JSON version property are not mutually exclusive for write requests, they are redundant, and generally clients should use one or the other depending on their interaction mechanism. See [#Partial-Library Syncing](#Partial-Library Syncing) for a discussion of possible syncing methods.
+While `If-Unmodified-Since-Version` and the JSON version property are not mutually exclusive for write requests, they are redundant, and generally clients should use one or the other depending on their interaction mechanism. See [#Partial-Library Syncing](#partial-library_syncing) for a discussion of possible syncing methods.
 
 #### ?since=&lt;version&gt;
 
@@ -77,7 +77,7 @@ When objects are created or modified locally by the user during regular usage, s
 
 ## Full-Library Syncing
 
-The following steps are for complete syncing of Zotero libraries, such as to enable full offline usage. For tips on alternative syncing methods, see [Partial-Library Syncing](#partial_library_syncing).
+The following steps are for complete syncing of Zotero libraries, such as to enable full offline usage. For tips on alternative syncing methods, see [Partial-Library Syncing](#partial-library_syncing).
 
 ### 1) Verify key access
 
@@ -154,7 +154,7 @@ Retrieve the versions of all objects changed since the last check for that objec
 
 (The `since` parameter can also be used on `.../tags` requests (without `format=versions`) by clients that don't download all items and wish to keep a list of all tags in a library up-to-date. It isn't necessary for clients that download all items to request updated tags directly, as item objects contain all associated tags.)
 
-The first request — e.g., for collection versions — can also include an `If-Modified-Since-Version: <last saved library version>` header. If the API returns `304 Not Modified`, no library data of any object type has changed since the version specified and no further requests need to be made to retrieve data unless there are [previously failed objects](#Handling save errors) that should be retried.
+The first request — e.g., for collection versions — can also include an `If-Modified-Since-Version: <last saved library version>` header. If the API returns `304 Not Modified`, no library data of any object type has changed since the version specified and no further requests need to be made to retrieve data unless there are [previously failed objects](#handling_save_errors) that should be retried.
 
 `200` response:
 
@@ -168,7 +168,7 @@ The first request — e.g., for collection versions — can also include an `If
 
 For each returned object, compare the version to the local version of the object. If the remote version doesn't match, queue the object for download. Generally all returned objects should have newer version numbers, but there are some situations, such as full syncs (i.e., `since=0`) or interrupted syncs, where clients may retrieve versions for objects that are already up-to-date locally. The version will also match for top-level items on the second, non-`/top` `items` request, since top-level items will have already been processed.
 
-Retrieve the queued objects, as well as any [flagged](#Handling save errors) as having previously failed to save, by key, up to 50 at a time, using the appropriate request for each object type:
+Retrieve the queued objects, as well as any [flagged](#handling_save_errors) as having previously failed to save, by key, up to 50 at a time, using the appropriate request for each object type:
 
     GET <userOrGroupPrefix>/collections?collectionKey=<key>,<key>,<key>,<key>
     GET <userOrGroupPrefix>/searches?searchKey=<key>,<key>,<key>,<key>

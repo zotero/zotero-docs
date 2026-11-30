@@ -167,7 +167,7 @@ null
 
 ### Document.getDocumentData
 
-Retrieves data string set by [setDocumentData](#setdocumentdata).
+Retrieves data string set by [setDocumentData](#documentsetdocumentdata).
 
 #### Parameters
 

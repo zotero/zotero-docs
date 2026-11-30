@@ -7,7 +7,7 @@ tags:
 
 For information on how to use Zotero's search features, see [Searching](searching). This page describes the settings in the Search pane of the Zotero preferences.
 
-The Search preferences pane is used to configure and manage Zotero's [PDF/EPUB/HTML full-text search](searching#PDF_Fulltext_Indexing) feature.
+The Search preferences pane is used to configure and manage Zotero's [PDF/EPUB/HTML full-text search](searching#full-text_indexing) feature.
 
 ![](/_media/preferences_search.png){ width=600 }
 

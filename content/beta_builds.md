@@ -39,7 +39,7 @@ Beta versions will update automatically, or you can update to the latest version
 
 ### Safari
 
-A beta version of the Zotero Connector is included in the [Zotero beta](#zotero) above.
+A beta version of the Zotero Connector is included in the [Zotero beta](#zotero_beta) above.
 
 ### Chrome/Edge
 

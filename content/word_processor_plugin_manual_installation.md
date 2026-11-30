@@ -1,6 +1,6 @@
 # Manually Installing the Zotero Word Processor Plugin
 
-The Zotero Word plugins will be installed automatically into Word for most users. If you don't see a Zotero toolbar in Word, you should [attempt to reinstall](word_processor_plugin_troubleshooting#zotero_toolbar_doesn_t_appear) the plugin from the Cite → Word Processors pane of the Zotero preferences. If you receive an error or still don't see the plugin after trying to reinstall from the preferences, you can try the manual installation instructions below.
+The Zotero Word plugins will be installed automatically into Word for most users. If you don't see a Zotero toolbar in Word, you should [attempt to reinstall](word_processor_plugin_troubleshooting#zotero_toolbar_doesnt_appear) the plugin from the Cite → Word Processors pane of the Zotero preferences. If you receive an error or still don't see the plugin after trying to reinstall from the preferences, you can try the manual installation instructions below.
 
 Note that, if you rely on manual installation, you may run into problems later due to the plugin in Word becoming outdated, so it's better to figure out why automatic installation isn't working (e.g., security software blocking the installation or an [incorrect Word Startup folder location](#locating_your_word_startup_folder)) and fix the underlying problem.
 

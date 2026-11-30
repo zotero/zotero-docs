@@ -53,7 +53,7 @@ If you see one of the above errors in a **new, empty document** (and not just a 
 
 1.  Close Word, restart Zotero, and then start Word.
 2.  If the plugin still isn't working, restart your computer. Start Zotero before starting Word.
-3.  If the plugin still isn't working, go to your [Word Startup folder](word_processor_plugin_manual_installation#locating_your_word_startup_folder), delete Zotero.dotm, and restart Word to make sure that the plugin is completely gone from Word. (If the "Zotero" tab isn't disappearing, see the steps in the linked section.) Once the "Zotero" tab is gone from Word, [reinstall the plugin](#zotero_toolbar_doesn_t_appear).
+3.  If the plugin still isn't working, go to your [Word Startup folder](word_processor_plugin_manual_installation#locating_your_word_startup_folder), delete Zotero.dotm, and restart Word to make sure that the plugin is completely gone from Word. (If the "Zotero" tab isn't disappearing, see the steps in the linked section.) Once the "Zotero" tab is gone from Word, [reinstall the plugin](#zotero_toolbar_doesnt_appear).
 4.  Make sure that you're running Zotero as the same user as Word. Specifically, check to make sure neither program is running as administrator (right-click → Properties → Compatibility). For security and stability reasons, you should typically not run any software as administrator.
 5.  In Word, go to File → Options → Trust Center → "Trust Center Settings…" → File Block Settings and make sure "Open" is unchecked for "RTF Files". Zotero needs to be able to open RTF files to insert text into your document.
 6.  Temporarily disable any security software you're running, which could interfere with the connection between Word and Zotero.
@@ -61,7 +61,7 @@ If you see one of the above errors in a **new, empty document** (and not just a 
 
 #### Zotero tab does not appear in the Word ribbon
 
-First, make sure you've tried the [general troubleshooting steps](#zotero_toolbar_doesn_t_appear).
+First, make sure you've tried the [general troubleshooting steps](#zotero_toolbar_doesnt_appear).
 
 Other things to try:
 
@@ -116,7 +116,7 @@ This issue affects the users of the Windows 10 October 2018 Update. To fix it yo
 
 #### "This command is not available because no document is open"
 
-Zotero's Word add-on may not work for documents in OneDrive. If you encounter this error, move your document to a different folder. Other cloud-syncing services such as Dropbox or Google Drive are not affected. (Note that Zotero documents should not be opened or edited in Google Drive's word processor as this [will break Zotero citations](#_citations_converted_to_plain_text). See [this thread](https://forums.zotero.org/discussion/41885/ms-word-2013-plugin-stopped-working-in-single-document/#Item_9) for details and developments.)
+Zotero's Word add-on may not work for documents in OneDrive. If you encounter this error, move your document to a different folder. Other cloud-syncing services such as Dropbox or Google Drive are not affected. (Note that Zotero documents should not be opened or edited in Google Drive's word processor as this [will break Zotero citations](#citations_converted_to_plain_text). See [this thread](https://forums.zotero.org/discussion/41885/ms-word-2013-plugin-stopped-working-in-single-document/#Item_9) for details and developments.)
 
 ### Mac
 
@@ -137,7 +137,7 @@ If Zotero.dotm still doesn't show up, you may not have correctly performed the [
 
 First, make sure the Zotero app is open and running on your computer. Note that this is the Zotero program, not the Zotero website or Zotero Connector in your browser.
 
-If Zotero is open and you're still receiving this error, you likely don't have the latest version of the Zotero plugin in Word. Go to your [Word Startup folder](word_processor_plugin_manual_installation#locating_your_word_startup_folder), delete Zotero.dotm, restart Word, and confirm that the Zotero tab is gone from Word. If it doesn't disappear, follow the instructions for identifying your *active* Word Startup folder, delete Zotero.dotm from there as well, and reset your Word Startup folder location to the default to avoid future problems. Once the Zotero tab is gone from Word, follow the steps under [#Zotero toolbar doesn't appear](#Zotero toolbar doesn't appear).
+If Zotero is open and you're still receiving this error, you likely don't have the latest version of the Zotero plugin in Word. Go to your [Word Startup folder](word_processor_plugin_manual_installation#locating_your_word_startup_folder), delete Zotero.dotm, restart Word, and confirm that the Zotero tab is gone from Word. If it doesn't disappear, follow the instructions for identifying your *active* Word Startup folder, delete Zotero.dotm from there as well, and reset your Word Startup folder location to the default to avoid future problems. Once the Zotero tab is gone from Word, follow the steps under [#Zotero toolbar doesn't appear](#zotero_toolbar_doesnt_appear).
 
 If you modified your Zotero installation to work with multiple instances, you may need to do [additional configuration](kb/multiple_instances#word). This does not apply to most users.
 
@@ -146,7 +146,7 @@ If you modified your Zotero installation to work with multiple instances, you ma
 If you get no response when you attempt to use the Word plugin, try the following steps:
 
 1.  Restart Word and try again.
-2.  If the plugin still isn't working in Word, go to your [Word Startup folder](word_processor_plugin_manual_installation#locating_your_word_startup_folder), delete Zotero.dotm, and restart Word to make sure that the plugin is completely gone from Word. Then [reinstall the plugin](#zotero_toolbar_doesn_t_appear).
+2.  If the plugin still isn't working in Word, go to your [Word Startup folder](word_processor_plugin_manual_installation#locating_your_word_startup_folder), delete Zotero.dotm, and restart Word to make sure that the plugin is completely gone from Word. Then [reinstall the plugin](#zotero_toolbar_doesnt_appear).
 
 #### Run-time error '5': Invalid procedure call or argument
 
@@ -200,4 +200,4 @@ When attempting to manually install Zotero LibreOffice Integration, you may see 
 
 *Add extension(s): &lt;DIRECTORY&gt;/Zotero_LibreOffice_Integration.oxt does not exist*
 
-We believe this is caused by a corrupt LibreOffice profile directory. Move or delete the [LibreOffice profile directory](https://wiki.documentfoundation.org/UserProfile), then follow the [instructions above](#zotero_toolbar_doesn_t_appear) to reinstall the Zotero LibreOffice extension. (This will revert any LibreOffice settings you have customized to their default state.)
+We believe this is caused by a corrupt LibreOffice profile directory. Move or delete the [LibreOffice profile directory](https://wiki.documentfoundation.org/UserProfile), then follow the [instructions above](#zotero_toolbar_doesnt_appear) to reinstall the Zotero LibreOffice extension. (This will revert any LibreOffice settings you have customized to their default state.)

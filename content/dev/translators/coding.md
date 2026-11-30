@@ -325,7 +325,7 @@ function detectSearch(item) {
 
 ## Utility Functions
 
-Zotero provides several [utility functions](https://github.com/zotero/utilities/blob/master/utilities.js) for translators to use. Some of them are used for asynchronous and synchronous HTTP requests; those are [discussed above](#batch_saving). In addition to those HTTP functions and the many standard functions provided by JavaScript, Zotero provides:
+Zotero provides several [utility functions](https://github.com/zotero/utilities/blob/master/utilities.js) for translators to use. Some of them are used for asynchronous and synchronous HTTP requests; those are [discussed above](#http_requests). In addition to those HTTP functions and the many standard functions provided by JavaScript, Zotero provides:
 
 -   `Zotero.Utilities.capitalizeTitle(title, ignorePreference)`  
     Applies English-style title case to the string, if the capitalizeTitles [hidden preference](preferences/hidden_preferences) is set. If `ignorePreference` is true, title case will be applied even if the preference is set to false. This function is often useful for fixing capitalization of personal names, in conjunction with the built-in string method `text.toLowerCase()`.

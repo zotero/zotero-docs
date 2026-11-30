@@ -10,7 +10,7 @@ This page documents the special sync operations available from the Sync → Rese
 
 **Please note:** These operations are for use only in rare, specific situations and are not necessary during normal usage or for general troubleshooting. In many cases, resetting will cause additional problems. If you're not sure what these options do, please ask for help on the [Zotero Forums](/forum) before using them.
 
-Before using any options on this page, make sure to first [back up your Zotero library](zotero_data#backing_up_your_zotero_library).
+Before using any options on this page, make sure to first [back up your Zotero library](zotero_data#backing_up_your_zotero_data).
 
 ## Replace Online Library
 
@@ -24,7 +24,7 @@ Note that "Replace Online Library" is only necessary when you want to undo chang
 2.  Restore your local data from either an external backup you made or one of the automatic backups in the [Zotero data directory](zotero_data).
 3.  Use "Replace Online Library" to upload the local version of your library.
 
-See [Restoring Your Zotero Library from a Backup](zotero_data#restoring_your_zotero_library_from_a_backup) for specific instructions for your situation.
+See [Restoring Your Zotero Library from a Backup](zotero_data#restoring_your_zotero_data_from_a_backup) for specific instructions for your situation.
 
 ### If the online library contains unwanted changes that haven't yet synced to your current computer
 

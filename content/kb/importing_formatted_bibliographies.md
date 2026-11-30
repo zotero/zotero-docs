@@ -15,7 +15,7 @@ If a document contains Zotero or Mendeley Desktop citations not in your library 
 If you still have the references in the reference manager, you can import them into Zotero:
 
 -   Zotero has a [built-in Mendeley importer](kb/mendeley_import) that can import all data and automatically relink citations in existing documents.
--   For other programs, export your data in a format such as RIS or BibTeX and then [import the file](adding_items_to_zotero#Importing_Records_from_Other_Reference_Tools) into Zotero. You'll need to replace all existing citations in any document for which you want Zotero to generate a correct bibliography.
+-   For other programs, export your data in a format such as RIS or BibTeX and then [import the file](adding_items_to_zotero#importing_from_other_tools) into Zotero. You'll need to replace all existing citations in any document for which you want Zotero to generate a correct bibliography.
 
 ### Citations inserted using Microsoft Word’s built-in citation feature
 
