@@ -6,8 +6,9 @@ docs_dir: content
 site_dir: build
 
 # Link validation: broken in-corpus references and missing anchors are
-# reported as warnings, and CI runs `mkdocs build --strict`, which turns them
-# into hard errors. Run the same command locally before opening a PR.
+# reported as warnings. CI's check-links job runs `mkdocs build --strict`,
+# which turns them into errors (a failed check, but it doesn't block deploy).
+# Run the same command locally before opening a PR.
 # `/`-prefixed links pass through as external (e.g. /download/, /blog/...).
 validation:
   links:
