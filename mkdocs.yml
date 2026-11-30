@@ -5,9 +5,9 @@ edit_uri: edit/main/content/
 docs_dir: content
 site_dir: build
 
-# Phase 1 of link validation: warn (not strict) on broken in-corpus references
-# and missing anchors. Once the existing broken links are cleaned up, the CI
-# can flip to `mkdocs build --strict` and these become hard errors.
+# Link validation: broken in-corpus references and missing anchors are
+# reported as warnings, and CI runs `mkdocs build --strict`, which turns them
+# into hard errors. Run the same command locally before opening a PR.
 # `/`-prefixed links pass through as external (e.g. /download/, /blog/...).
 validation:
   links:

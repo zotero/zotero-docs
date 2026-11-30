@@ -12,6 +12,10 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # Least privilege: the build only needs to read the repository.
+    # (The deploy job keeps its own permissions block.)
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,11 +30,11 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      # TEMP: `--strict` is off while we clean up legacy broken-link
-      # warnings inherited from the DokuWiki conversion (~80 at last count,
-      # mostly stale anchors). Re-enable once those are at 0 so any new
-      # broken in-corpus link fails the build.
-      - run: mkdocs build
+      # `--strict` turns every MkDocs warning into an error, so a pull
+      # request that adds a broken in-corpus link or a missing anchor fails
+      # here instead of silently shipping. The legacy DokuWiki warnings have
+      # been cleaned up (0 left), so this is now safe to enforce.
+      - run: mkdocs build --strict
 
       - uses: actions/upload-artifact@v4
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
