@@ -77,7 +77,7 @@ Note that if you're using "download files as needed" for file syncing, your atta
 
 Between manual backups, automatic backups, and synced data, it's often possible to restore a lost Zotero library or restore data that was accidentally deleted.
 
-Before following these steps, be sure that [Zotero is looking in the right place for your data](#locating_your_zotero_data).
+Before following these steps, be sure that [Zotero is looking in the right place for your data](#locating_missing_zotero_data).
 
 ### Restoring Your Zotero Data Using Zotero Syncing
 
