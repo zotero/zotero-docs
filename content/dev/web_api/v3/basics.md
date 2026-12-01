@@ -37,9 +37,9 @@ API keys can be included in requests in one of three ways:
 
 1.  As an HTTP header in the form `Zotero-API-Key: P9NiFoyLeZu2bZNvvuQPDWsd`
 2.  As an HTTP header in the form `Authorization: Bearer P9NiFoyLeZu2bZNvvuQPDWsd`
-3.  As a URL query parameter, in the form `key=P9NiFoyLeZu2bZNvvuQPDWsd` (not recommended)
+3.  As a URL query parameter, in the form `key=P9NiFoyLeZu2bZNvvuQPDWsd` (not recommended, and not accepted for file requests)
 
-Use of an HTTP header is recommended, as it allows use of URLs returned from the API (e.g., for pagination) without modification.
+Use of an HTTP header is recommended, as it prevents API keys from being accidentally logged or shared and allows use of URLs returned from the API (e.g., for pagination) without modification. File requests (`/file`, `/file/view`, and `/file/view/url`) do not accept the `key` parameter and will return `400` if it is present, even if a header is also provided.
 
 `Authorization: Bearer` is also the authentication mechanism for OAuth 2.0. While Zotero currently supports only OAuth 1.0a, when support for OAuth 2.0 is added, clients will no longer need to extract the API key from the OAuth response and pass it to the API separately.
 
