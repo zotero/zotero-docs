@@ -43,7 +43,7 @@ Where possible, use the plugin APIs (`Zotero.MenuManager`, `Zotero.ItemPaneManag
 ### Main windows
 
 -   All library tabs in a window can be closed, so a main window might have no library view. Code that iterates `Zotero.getMainWindows()` should check `win.ZoteroPane?.libraryView`.
--   The `onMainWindowLoad` and `onMainWindowUnload` plugin hooks now follow a window's library views rather than the window itself: `onMainWindowLoad` is called when a window's first library view loads, and `onMainWindowUnload` is called when its last library view is destroyed or the window closes. The same window can go through this cycle more than once, so `onMainWindowUnload` should fully undo what `onMainWindowLoad` did.
+-   The `onMainWindowLoad` and `onMainWindowUnload` plugin hooks are called once when a main window opens and closes, whether or not the window has a library tab. `onMainWindowLoad` is called before any of the window's library views are created, so `ZoteroPane.itemsView`, `collectionsView`, etc., are always `null` at that point. Use the new library view hooks (see below) for code that depends on the items list, collections pane, or other library UI.
 -   `Zotero.getActiveZoteroPane()` returns the most recent window's `ZoteroPane` if it has a library view and otherwise the most recently activated one that does. `Zotero.getZoteroPanes()` returns the `ZoteroPane` of every main window.
 -   Opening a reader or note in a new window now opens a main window with the reader or note as its only tab. The separate reader window (`reader.xhtml`) and note window (`note.xhtml`) were removed, and reader and note tabs can be moved between windows.
     -   `Zotero.Reader.open()` with `openInWindow` now returns the new window's `ReaderTab` instead of a `ReaderWindow`
@@ -52,6 +52,24 @@ Where possible, use the plugin APIs (`Zotero.MenuManager`, `Zotero.ItemPaneManag
 ### Library views
 
 -   The library UI moved into a `<library-view>` element. `ZoteroPane.libraryView` is the window's active library view (the selected or most recently selected one), and `ZoteroPane.libraryViews` lists all of them.
+-   The new `onLibraryViewLoad` and `onLibraryViewUnload` plugin hooks are called with `{ window, libraryView }` when each library view finishes loading and when it goes away (its tab is closed or unloaded, or its window closes). Use them for changes to a library view's DOM and for anything else that needs a library view.
+-   A window's hooks are called in order: `onMainWindowLoad`, `onLibraryViewLoad` and `onLibraryViewUnload` for each library view, and then `onMainWindowUnload`. Zotero doesn't wait for a hook that returns a promise, so if a hook depends on async work started by an earlier one, store the promise and await it:
+
+        :::js
+        let windowSetup = new WeakMap();
+
+        function onMainWindowLoad({ window }) {
+            windowSetup.set(window, setUpWindow(window));
+        }
+
+        async function onLibraryViewLoad({ window, libraryView }) {
+            await windowSetup.get(window);
+            if (!libraryView.loaded) {
+                return;
+            }
+            addViewUI(libraryView);
+        }
+
 -   `ZoteroPane.collectionsView`, `itemsView`, `itemPane`, and `tagSelector`, and `ZoteroPane` methods that use them (e.g., `getSelectedItems()`), resolve to the active library view each time they're accessed. Async code that should stay with the view it started in, even if the user switches tabs in the meantime, should capture the view before awaiting:
 
         :::js
@@ -62,7 +80,7 @@ Where possible, use the plugin APIs (`Zotero.MenuManager`, `Zotero.ItemPaneManag
 -   For backward compatibility, a window's first library view keeps the original element ids. Other views append their tab's id to each element id (e.g., `zotero-items-tree-tab-k3Xq9TzA`), and every element in a view also gets a class matching its base id.
     -   `document.getElementById('zotero-items-tree')` always returns the first view's element, even when another library tab is selected. Use `libraryView.getElement('zotero-items-tree')` to find an element in a given view.
     -   CSS rules should match the class as well as the id: `#zotero-items-toolbar` → `:is(#zotero-items-toolbar, .zotero-items-toolbar)`
-    -   Changes you make directly to the library view's DOM in `onMainWindowLoad` apply only to the window's first library view
+    -   Make changes to a library view's DOM in `onLibraryViewLoad`, which is called for every library view, rather than in `onMainWindowLoad`
 -   Background library tabs are unloaded after 24 hours, or when too many are loaded, and recreated when they're selected again, so a view's elements can be destroyed and recreated. A window's last loaded library view is never unloaded.
 -   Each window keeps its own item pane section order (`sidenav.order`), pinned item pane section (`pinnedPane`), quick search mode (`search.quicksearch-mode`), and items list columns. The prefs hold the most recently changed values and are used for new windows. To read, change, or observe the value for a specific window, use `Zotero.Prefs.getForWindow(win, name)`, `Zotero.Prefs.setForWindow(win, name, value)`, and `Zotero.Prefs.observeForWindow(win, name, handler)`.
 
