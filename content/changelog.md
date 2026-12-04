@@ -2,6 +2,29 @@
 
 Changes in released versions of Zotero 10.0 are documented on this page. To follow development, see the [commit log on GitHub](https://github.com/zotero/zotero/commits/). More recent changes may be available in a [beta build](beta_builds).
 
+## Changes in 10.0.10 (December 4, 2026)
+
+- [Security] Fixed multiple security issues
+- [Mac] Fixed Connector saves and local API stopping after an automatic update with no windows open
+- Fixed new item sometimes appearing twice at the top of the items list
+- Fixed file drops into blank space in Unfiled Items (since 10.0)
+- Detect duplicates that differ only in typographic punctuation
+- Fixed journal abbreviation dropping title words that resemble stop words
+- Offer "Remove from Collection" when child items are selected along with their parents
+- Fixed Advanced Search opened from a quick search in Feeds
+- Fixed missing gap between tag swatches and title in items list when Title wasn't first column (since 10.0)
+- Fixed empty reader tab title for items without metadata
+- Fixed "Don't show again for 30 days" in warning for outdated word processor plugin
+- Trim whitespace from WebDAV username
+- Conflict resolution window
+  - Fixed unreadable annotations in dark mode
+  - Fixed headings not scaling with font size
+- Mendeley import fixes
+  - Fixed import possibly erasing the selected collection
+  - Fixed import offered from Word doing nothing if Mendeley data hadn't been imported before
+  - Don't import notebooks when relinking citations
+- Miscellaneous other bug fixes
+
 ## Changes in 10.0.9 (November 10, 2026)
 
 *Zotero for Mac only*
