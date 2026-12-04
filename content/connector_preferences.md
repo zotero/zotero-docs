@@ -5,7 +5,7 @@ tags:
 
 # Zotero Connector Preferences
 
-The Zotero Connector browser extensions allow you to add items to your Zotero library with the [click of a button](adding_items_to_zotero#web_translators) in Firefox, Chrome, or Safari. This page describes the preferences for the Zotero Connectors.
+The Zotero Connector browser extensions allow you to add items to your Zotero library with the [click of a button](adding_items_to_zotero#via_your_web_browser) in Firefox, Chrome, or Safari. This page describes the preferences for the Zotero Connectors.
 
 ## Accessing the Zotero Connector Preferences
 

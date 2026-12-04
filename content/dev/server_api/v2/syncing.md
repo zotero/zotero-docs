@@ -43,7 +43,7 @@ The `If-Modified-Since-Version` request header can be used to efficiently check 
 
 #### If-Unmodified-Since-Version
 
-The `If-Unmodified-Since-Version` request header is used to ensure that existing data won't be overwritten by a client with out-of-date data. All write requests that modify existing objects must include either the `If-Unmodified-Since-Version: <version>` header or a [#JSON version property](#JSON version property) for each object. If both are omitted, the API will return a `428 Precondition Required`.
+The `If-Unmodified-Since-Version` request header is used to ensure that existing data won't be overwritten by a client with out-of-date data. All write requests that modify existing objects must include either the `If-Unmodified-Since-Version: <version>` header or a [#JSON version property](#json_version_property) for each object. If both are omitted, the API will return a `428 Precondition Required`.
 
 For write requests to multi-object endpoints such as `<userOrGroupPrefix>/items`, the API will return `412 Precondition Failed` if the library has been modified since the passed version. For write requests to single-object endpoints such as `<userOrGroupPrefix>/items/<itemKey>`, the API will return a `412` if the object has been modified since the passed version.
 
@@ -59,7 +59,7 @@ Clients should generally use `If-Unmodified-Since-Version` for multi-object requ
 
 If included in JSON submitted back to the API, the JSON version property will behave equivalently to a single-object `If-Unmodified-Since-Version`: if the object has been modified since the specified version, the API will return a `412 Precondition Failed`. When writing objects that include objects keys, either the request must include `If-Unmodified-Since-Version` or each object must include the JSON version property. When writing new objects with an object key in a request without `If-Unmodified-Since-Version`, use the special version 0 to indicate that the objects should not yet exist on the server.
 
-While `If-Unmodified-Since-Version` and the JSON version property are not mutually exclusive for write requests, they are redundant, and generally clients should use one or the other depending on their interaction mechanism. See [#Partial-Library Syncing](#Partial-Library Syncing) for a discussion of possible syncing methods.
+While `If-Unmodified-Since-Version` and the JSON version property are not mutually exclusive for write requests, they are redundant, and generally clients should use one or the other depending on their interaction mechanism. See [#Partial-Library Syncing](#partial-library_syncing) for a discussion of possible syncing methods.
 
 #### zapi:version Atom entry element
 
@@ -87,7 +87,7 @@ Like `format=keys`, `format=versions` is not limited by a maximum number of resu
 
 ## Full-Library Syncing
 
-The following steps are for complete syncing of Zotero libraries, such as to enable full offline usage. For tips on alternative syncing methods, see [Partial-Library Syncing](#partial_library_syncing).
+The following steps are for complete syncing of Zotero libraries, such as to enable full offline usage. For tips on alternative syncing methods, see [Partial-Library Syncing](#partial-library_syncing).
 
 ### 1) Get updated group metadata
 

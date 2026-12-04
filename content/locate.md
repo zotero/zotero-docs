@@ -11,7 +11,7 @@ Which menu entries are available depends on the type of items you have selected 
 -   **Show File** - locates the files/PDFs of the items on your computer
 -   **Library Lookup** - looks up the items in your library of choice using OpenURL
 -   **CrossRef Lookup** - looks up and resolves the DOI of the items
--   **Manage Lookup Engines…** -- See [#Managing Lookup Engines](#Managing Lookup Engines)
+-   **Manage Lookup Engines…** -- See [#Managing Lookup Engines](#managing_lookup_engines)
 
 ## Library Lookup
 

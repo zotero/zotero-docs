@@ -20,7 +20,7 @@ There are a number of possible causes for this error. Make sure you are running 
 #### If you can insert a citation into a new, empty document but receive a communication error in an existing document:
 
 1.  Verify that you have the CSL style file used by the document installed.
-2.  See [Debugging Broken Documents](word_processor_plugin_troubleshooting#debugging_broken_documents).
+2.  See [Debugging Broken Documents](word_processor_plugin_troubleshooting#fixing_broken_documents).
 
 #### If you receive a communication error when attempting to insert a citation into a new, empty document:
 

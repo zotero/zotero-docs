@@ -23,7 +23,7 @@ A single translator can have multiple types. For example, many import translator
 
 During development, you should fork the [Zotero Translators GitHub repository](https://github.com/zotero/translators) and clone it to disk (see [Contributing Translators](#contributing_translators)). [Scaffold](dev/translators/scaffold) will prompt you for the folder you cloned it into.
 
-* Zotero automatically keeps the “translators” subdirectory of the [Zotero data directory](zotero_data#locating_your_zotero_library) up to date with the central repository. You generally should not touch the files in that directory. *
+* Zotero automatically keeps the “translators” subdirectory of the [Zotero data directory](zotero_data#locating_your_zotero_data) up to date with the central repository. You generally should not touch the files in that directory. *
 
 Zotero translators are stored as individual JavaScript files. On disk, they have three sections:
 

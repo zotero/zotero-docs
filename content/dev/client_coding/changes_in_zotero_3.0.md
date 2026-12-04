@@ -76,7 +76,7 @@ It is possible to create add-ons for Zotero Standalone just as one would create 
     </em:targetApplication>
 ```
 
-where minVersion is the lowest Zotero Standalone version you have tested with, and maxVersion is the maximum version you can reasonably expect your add-on to work with. For add-ons that overlay [zoteroPane.xul](dev/client_coding/changes_in_zotero_2.1#changes_to_interface_related_code), this addition should be sufficient, and the same XPI should work in both Firefox and Zotero Standalone. If your add-on overlays browser.xul, you should change it to overlay zoteroPane.xul.
+where minVersion is the lowest Zotero Standalone version you have tested with, and maxVersion is the maximum version you can reasonably expect your add-on to work with. For add-ons that overlay [zoteroPane.xul](dev/client_coding/changes_in_zotero_2.1#changes_to_interface-related_code), this addition should be sufficient, and the same XPI should work in both Firefox and Zotero Standalone. If your add-on overlays browser.xul, you should change it to overlay zoteroPane.xul.
 
 Calls to `window.loadURI()` will not work in Zotero Standalone. However, you can use `ZoteroPane.loadURI()` to load a URI in the default browser, or `ZoteroStandalone.openInViewer()` to open a page in Zotero Standalone.
 

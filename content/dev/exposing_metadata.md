@@ -8,7 +8,7 @@ When exposing metadata, it's important to identify the object of interest: this 
 
 ## Zotero-Ready Web Applications
 
-The easiest way to expose bibliographic metadata is to use a web application that comes with this feature, or offers it through a plugin or minimal configuration. Examples are the content management systems [WordPress](http://wordpress.org/) (together with a [WordPress metadata plugin](plugins#wordpress)) and [Omeka](http://www.omeka.org), and the web-based bibliographic managers [refbase](http://www.refbase.net) and [Bebop BibTeX publisher](http://people.alari.ch/derino/Software/Bebop/).
+The easiest way to expose bibliographic metadata is to use a web application that comes with this feature, or offers it through a plugin or minimal configuration. Examples are the content management systems [WordPress](http://wordpress.org/) (together with a [WordPress metadata plugin](plugins)) and [Omeka](http://www.omeka.org), and the web-based bibliographic managers [refbase](http://www.refbase.net) and [Bebop BibTeX publisher](http://people.alari.ch/derino/Software/Bebop/).
 
 Zotero-compatible OPAC (Online Public Access Catalog) software packages for libraries, archives, and museums include:
 

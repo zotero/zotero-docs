@@ -12,7 +12,7 @@ If you have a general question about Zotero, check the [Frequently Asked Questio
 
 If you're experiencing a problem, the following dedicated troubleshooting pages may be helpful:
 
--   [Issues installing Zotero](installation#troubleshooting_installation_issues)
+-   [Issues installing Zotero](installation#troubleshooting)
 -   [Issues with Zotero data](zotero_data) (e.g., library missing, restoring from a backup)
 -   [Issues saving from websites](troubleshooting_translator_issues)
 -   [Issues with word processor plugins](word_processor_plugin_troubleshooting)

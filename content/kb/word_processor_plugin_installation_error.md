@@ -23,7 +23,7 @@ Zotero will automatically try to install the Word plugin and keep it up to date.
 5.  If you are working on a computer provided by your institution, contact your IT department.
 6.  [Install the plugin manually](word_processor_plugin_manual_installation#word_for_windows).
 
-If the plugin doesn't appear in Word after a manual installation, see [Zotero toolbar doesn't appear](word_processor_plugin_troubleshooting#zotero_toolbar_doesn_t_appear).
+If the plugin doesn't appear in Word after a manual installation, see [Zotero toolbar doesn't appear](word_processor_plugin_troubleshooting#zotero_toolbar_doesnt_appear).
 
 Note that you'll need to repeat a manual installation every time the plugin is updated, so it's much better to fix automatic installation. To troubleshoot the automatic installation, please create a new thread in the [Zotero Forums](/forum) so we can try to help. Be sure to include a [Report ID](reporting_problems#provide_a_report_id) from Zotero, your operating system and Word versions (open a Word document, choose File from the top-left corner, click Account in the left navigation bar, and see the section under About Word, on the right side of the window), and the steps you've taken to try to fix the problem.
 
@@ -41,7 +41,7 @@ Zotero will automatically try to install the Word plugin and keep it up to date.
 6.  If you are working on a Mac provided by your institution, contact your IT department.
 7.  [Install the plugin manually](word_processor_plugin_manual_installation#word_for_mac).
 
-If the plugin doesn't appear in Word after a manual installation, see [Zotero toolbar doesn't appear](word_processor_plugin_troubleshooting#zotero_toolbar_doesn_t_appear).
+If the plugin doesn't appear in Word after a manual installation, see [Zotero toolbar doesn't appear](word_processor_plugin_troubleshooting#zotero_toolbar_doesnt_appear).
 
 Note that you'll need to repeat a manual installation every time the plugin is updated, so it's much better to fix automatic installation. To troubleshoot the automatic installation, please create a new thread in the [Zotero Forums](/forum) so we can try to help. Be sure to include a [Report ID](reporting_problems#provide_a_report_id) from Zotero, your operating system and Word versions (in Word, go to the Word menu → About Microsoft Word to find the full version number), and the steps you've taken to try to fix the problem.
 
@@ -58,6 +58,6 @@ Zotero will automatically try to install the LibreOffice plugin and keep it up t
 4.  If you are working on a computer provided by your institution, contact your IT department.
 5.  [Install the plugin manually](word_processor_plugin_manual_installation#libreoffice).
 
-If the plugin doesn't appear in Word after a manual installation, see [Zotero toolbar doesn't appear](word_processor_plugin_troubleshooting#zotero_toolbar_doesn_t_appear).
+If the plugin doesn't appear in Word after a manual installation, see [Zotero toolbar doesn't appear](word_processor_plugin_troubleshooting#zotero_toolbar_doesnt_appear).
 
 Note that you'll need to repeat a manual installation every time the plugin is updated, so it's much better to fix automatic installation. To troubleshoot the automatic installation, please create a new thread in the [Zotero Forums](/forum) so we can try to help. Be sure to include a [Report ID](reporting_problems#provide_a_report_id) from Zotero, your operating system and LibreOffice version, and the steps you've taken to try to fix the problem.

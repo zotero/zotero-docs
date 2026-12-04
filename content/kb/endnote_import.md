@@ -23,7 +23,7 @@ With older EndNote libraries, it may be necessary to convert figures to attachme
 
 ## Importing into Zotero
 
-If you are not importing into an empty library, we **highly recommend** [making a backup of you Zotero data directory](zotero_data#backing_up_your_zotero_library). This can avoid frustration if you do not like the way your library has transferred. In that event, simply [restore your library from the backup](zotero_data#restoring_your_zotero_library_from_a_backup1).
+If you are not importing into an empty library, we **highly recommend** [making a backup of you Zotero data directory](zotero_data#backing_up_your_zotero_data). This can avoid frustration if you do not like the way your library has transferred. In that event, simply [restore your library from the backup](zotero_data#restoring_your_zotero_data_from_a_backup_1).
 
 You should also temporarily disable automatic sync in Zotero's [Sync preferences](preferences/sync). After you have imported your library and checked to be sure you are satisfied with the imported data, you can re-enable automatic sync.
 

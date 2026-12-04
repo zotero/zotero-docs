@@ -66,7 +66,7 @@ To look up metadata, Zotero uses Library of Congress, [WorldCat](http://www.worl
 
 ## Adding PDFs and Other Files
 
-As explained above, when possible, we recommend saving items [using the Save to Zotero button](#add_via_your_web_browser) in your browser from the primary webpage (e.g, a journal article's abstract page) rather than adding PDFs directly. The Save to Zotero button will usually save high-quality metadata and also automatically download the relevant PDF if you have access to it.
+As explained above, when possible, we recommend saving items [using the Save to Zotero button](#via_your_web_browser) in your browser from the primary webpage (e.g, a journal article's abstract page) rather than adding PDFs directly. The Save to Zotero button will usually save high-quality metadata and also automatically download the relevant PDF if you have access to it.
 
 If there's no primary webpage, you can click the Save to Zotero button while viewing the PDF in your browser to save the PDF directly.
 
@@ -80,13 +80,13 @@ When you add a PDF directly, Zotero will initially save it as a standalone attac
 
 If Zotero isn't able to retrieve metadata for the PDF, you'll be left with just the standalone attachment. You have a few options:
 
--   If you can find a source for metadata online, you can save a regular bibliographic item by [using the Save to Zotero button on the article page](#add_via_your_web_browser) and drag the attachment item onto the new item.
+-   If you can find a source for metadata online, you can save a regular bibliographic item by [using the Save to Zotero button on the article page](#via_your_web_browser) and drag the attachment item onto the new item.
 -   If you have a DOI, ISBN, or other identifier, you can right-click on the attachment item, choose Create Parent Item, and enter the identifier to retrieve metadata.
 -   If all else fails, you can click Manual Entry in the Create Parent Item window to enter metadata manually.
 
 ## Saving Webpages
 
-With Zotero, you can create an item from any webpage by clicking the save button in the browser toolbar. If the page isn't recognized by a [translator](#web_translators), you'll see the gray webpage icon. If the page does have a recognized translator, you can force Zotero to save a Web Page item instead by right-clicking (click-and-hold in Safari) on the Zotero save button and choosing "Save to Zotero (Web Page with/without Snapshot)"
+With Zotero, you can create an item from any webpage by clicking the save button in the browser toolbar. If the page isn't recognized by a [translator](#via_your_web_browser), you'll see the gray webpage icon. If the page does have a recognized translator, you can force Zotero to save a Web Page item instead by right-clicking (click-and-hold in Safari) on the Zotero save button and choosing "Save to Zotero (Web Page with/without Snapshot)"
 
 **Firefox:**  
 ![connector_webpage_firefox.png](/_media/connector_webpage_firefox.png){ width=115 }

@@ -38,7 +38,7 @@ If you wish to convert linked files to stored files in order to allow Zotero to 
 
 ### Adding Files via the Browser
 
-Zotero can automatically save associated web page snapshots and PDFs when you use the [Zotero Connector save button in your web browser](adding_items_to_zotero#web_translators) (whether associated snapshots and PDFs are saved can be changed in the Zotero [preferences](preferences)). Such snapshots and PDFs are stored as copies in [Zotero data directory](zotero_data), and appear as child items of the saved item.
+Zotero can automatically save associated web page snapshots and PDFs when you use the [Zotero Connector save button in your web browser](adding_items_to_zotero#via_your_web_browser) (whether associated snapshots and PDFs are saved can be changed in the Zotero [preferences](preferences)). Such snapshots and PDFs are stored as copies in [Zotero data directory](zotero_data), and appear as child items of the saved item.
 
 ### Adding Files via the Zotero window
 
