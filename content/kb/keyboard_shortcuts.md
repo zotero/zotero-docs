@@ -197,28 +197,47 @@ The annotation is saved immediately, and the popup will close on its own after a
 
 ### Notes
 
-<p style="color: red"><strong>This section hasn't been fully updated for the new note editor in Zotero 6.</strong></p>
 
 | Function                 | Windows/Linux                | Mac OS                     |
 |--------------------------|------------------------------|----------------------------|
 | Bold                     | `Ctrl`+B                     | `Cmd`+B                    |
 | Italic                   | `Ctrl`+I                     | `Cmd`+I                    |
 | Underline                | `Ctrl`+U                     | `Cmd`+U                    |
-| Select All               | `Ctrl`+A                     | `Cmd`+A                    |
+| Select all               | `Ctrl`+A                     | `Cmd`+A                    |
 | Undo                     | `Ctrl`+Z                     | `Cmd`+Z                    |
 | Redo                     | `Ctrl`+Y or `Ctrl`+`Shift`+Z | `Cmd`+Y or `Cmd`+`Shift`+Z |
 | Cut                      | `Ctrl`+X                     | `Cmd`+X                    |
 | Copy                     | `Ctrl`+C                     | `Cmd`+C                    |
 | Paste                    | `Ctrl`+V                     | `Cmd`+V                    |
 | Paste without formatting | `Ctrl`+`Shift`+V             | `Cmd`+`Shift`+V            |
-| Format Heading 1 to 6    | `Shift`+`Alt`+1/6            | `Ctrl`+`Alt`+1/6           |
-| Format as Paragraph      | `Shift`+`Alt`+7              | `Ctrl`+`Alt`+7             |
-| Format as Div            | `Shift`+`Alt`+8              | `Ctrl`+`Alt`+8             |
-| Format as Address        | `Shift`+`Alt`+9              | `Ctrl`+`Alt`+9             |
-| Find and Replace         | `Ctrl`+F                     | `Cmd`+F                    |
-| Insert Link              | `Ctrl`+K                     | `Cmd`+K                    |
-| Focus/jump to toolbar    | `Alt`+F10                    | `Alt`+`F10`                |
+| Find and replace         | `Ctrl`+F                     | `Cmd`+F                    |
+| Insert link              | `Ctrl`+K                     | `Cmd`+K                    |
+| Insert citation          | `Ctrl`+`Alt`+C               | `Cmd`+`Ctrl`+C             |
+| Format heading 1 to 6    | `Ctrl`+`Shift`+1/6           | `Cmd`+`Shift`+1/6          |
+| Format bullet list       | `Ctrl`+`Shift`+8             | `Cmd`+`Shift`+8            |
+| Format numbered list     | `Ctrl`+`Shift`+9             | `Cmd`+`Shift`+9            |
+| Format paragraph         | `Ctrl`+`Shift`+0             | `Cmd`+`Shift`+0            |
+| Format code block        | `Ctrl`+`Shift`+\\            | `Cmd`+`Shift`+\\           |
+| Format code inline       | `Ctrl`+ \`                   | `Cmd`+\`                   |
+| Horizontal rule          | `Ctrl`+`_`                   | `Cmd`+`_`                  |
+| Focus/jump to toolbar    | `Alt+F10`                    | `Alt`+`F10`                |
 
+
+| Function     | Input Rule                       |
+|--------------|----------------------------------|
+| Bold         | \*\*text\*\* or \_\_text\_\_     |
+| Italic       | \*text\* or \_text\_             |
+| Strike       | ~~text~~                         |
+| Inline code  | \`text\`                         |
+| Code block   | \`\`\` text                      |
+| Inline math  | $ text $                         |
+| Math block   | $$ text                          |
+| Blockquote   | \> text                          |
+| Numeric list | 1. text                          |
+| Bullet list  | - text                           |
+| Link         | \[text](https://link)            |
+| Heading      | # text, ## text, etc.            |
+            
 ## Zotero Connector
 
 Chrome, Firefox, and Edge all provide a way to assign a keyboard shortcut to the Save to Zotero button. Consult your browser documentation for more information.
