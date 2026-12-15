@@ -9,7 +9,7 @@ Group Libraries are separate from your personal My Library, so you can also use 
 There are two ways to create Zotero groups.
 
 1.  You can go to File → New Library → "New Group…" in Zotero.
-2.  You can click the "Create a New Group" button on the [groups landing page](/groups) on zotero.org.
+2.  You can click the "Create a New Group" button on the [groups landing page](https://www.zotero.org/groups/) on zotero.org.
 
 ## Group Types
 
