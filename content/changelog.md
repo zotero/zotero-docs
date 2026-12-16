@@ -2,6 +2,12 @@
 
 Changes in released versions of Zotero 10.0 are documented on this page. To follow development, see the [commit log on GitHub](https://github.com/zotero/zotero/commits/). More recent changes may be available in a [beta build](beta_builds).
 
+## Changes in 10.0.11 (December 16, 2026)
+
+- [Security] Fixed multiple security issues
+- Fixed freeze when previewing EPUBs with table-styled blocks
+- Fixed possible startup error instead of data directory access prompt when database couldn't be opened
+
 ## Changes in 10.0.10 (December 4, 2026)
 
 - [Security] Fixed multiple security issues
