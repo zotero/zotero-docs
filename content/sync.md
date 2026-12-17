@@ -20,7 +20,7 @@ Data syncing syncs library items, but doesn't sync attached files (PDFs, audio a
 
 ### Zotero Storage
 
-Zotero Storage is the recommended file sync option. It has several advantages over WebDAV syncing, including syncing of files in [group libraries](groups), web-based access to PDFs and other attachments, easier setup, guaranteed compatibility, and improved upload performance for certain files. Each Zotero user is given 300 MB of free Zotero Storage for attached files, with [larger storage plans](storage#storage_pricing) available for purchase.
+Zotero Storage is the recommended file sync option. It has several advantages over WebDAV syncing, including syncing of files in [group libraries](groups), web-based access to PDFs and other attachments, easier setup, guaranteed compatibility, and improved upload performance for certain files. Each Zotero user is given 300 MB of free Zotero Storage for attached files, with [larger storage plans](storage#storage_subscriptions) available for purchase.
 
 See the [Zotero Storage](storage) documentation for more information.
 
@@ -48,7 +48,7 @@ If, for whatever reason, you are unable to use Zotero's syncing features, there 
 
 If you want to avoid syncing any data to Zotero servers:
 
--   You can close Zotero, manually copy your entire [Zotero data directory](zotero_data) to a synced folder on one computer, and then restore it — again with Zotero closed — on another computer, as if you were performing a [backup and restore](zotero_data#backing_up_your_zotero_library) of your data.
+-   You can close Zotero, manually copy your entire [Zotero data directory](zotero_data) to a synced folder on one computer, and then restore it — again with Zotero closed — on another computer, as if you were performing a [backup and restore](zotero_data#backing_up_your_zotero_data) of your data.
 
 If you want to use Zotero data syncing but use an external service to sync just your Zotero attachment files:
 

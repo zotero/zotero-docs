@@ -226,4 +226,4 @@ You likely selected the wrong Google account. See [Authentication](#authenticati
 
 If you encounter other problems citing in Google Docs, let us know in the [Zotero Forums](https://forums.zotero.org). Provide a [Debug ID](debug_output) from the Zotero Connector for reloading Google Docs and trying to perform the relevant action.
 
-You should always troubleshoot in a new, empty document or with a copy of the original document, using File → "Make a copy…". If something isn't working in a particular document, the document version history may allow you to revert to an earlier version. Some of the [Debugging Broken Documents](word_processor_plugin_troubleshooting#debugging_broken_documents) steps may also be useful in Google Docs.
+You should always troubleshoot in a new, empty document or with a copy of the original document, using File → "Make a copy…". If something isn't working in a particular document, the document version history may allow you to revert to an earlier version. Some of the [Debugging Broken Documents](word_processor_plugin_troubleshooting#fixing_broken_documents) steps may also be useful in Google Docs.

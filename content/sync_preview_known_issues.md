@@ -37,7 +37,7 @@ Testing is needed most in the following areas:
 -   Other issues
     -   "Duplicate Item" does not work on items with tags ([#1063](https://www.zotero.org/trac/ticket/1063)).
 
-Bugs marked "fixed on trunk" are fixed on the [development trunk](dev/source_code#development_xpi). The same [data loss warning](2.0#data_loss_warning) applies to the current trunk builds as the Sync Preview, only more so.
+Bugs marked "fixed on trunk" are fixed on the [development trunk](dev/source_code). The same [data loss warning](2.0) applies to the current trunk builds as the Sync Preview, only more so.
 
 To provide helpful bug reports, you generally must be running Zotero with [debug output](debug_output) enabled, as this will allow you to follow the syncing process and view client and server errors.
 

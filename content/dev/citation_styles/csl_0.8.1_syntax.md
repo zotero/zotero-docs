@@ -27,7 +27,7 @@ Before the style element, each CSL style should include the XML declaration elem
 -   `xmlns`: the namespace declaration that binds the elements in the style to the given namespace URI
 -   `class`: with two possible values, "in-text" or "note", this specifies whether the style is note-based or uses in-text citations coupled to a bibliography
 -   `xml:lang` (optional): specifies the locale used for argument values within the style
--   `default-locale` (optional): sets the localization of the style output. The effect is currently limited to localization of preset strings (e.g. "edited by"), but plans exist to extend this to punctuation (French quotes, different punctuation around quotation marks in American and British English). N.B. Support for the default-locale argument has not yet been implemented in Zotero. Currently styles are solely localized according to the locale set in Firefox, which can be overruled with the [export.bibliographyLocale](preferences/hidden_preferences#export_and_citation_settings) user preference.
+-   `default-locale` (optional): sets the localization of the style output. The effect is currently limited to localization of preset strings (e.g. "edited by"), but plans exist to extend this to punctuation (French quotes, different punctuation around quotation marks in American and British English). N.B. Support for the default-locale argument has not yet been implemented in Zotero. Currently styles are solely localized according to the locale set in Firefox, which can be overruled with the [export.bibliographyLocale](preferences/hidden_preferences#citation_quickcopy_settings) user preference.
 
 An example of a preamble is shown below. For most styles only the value of `class` and `default-locale` will differ.
 

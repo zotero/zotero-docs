@@ -6,7 +6,7 @@ JavaScript code in Zotero should conform to the following coding and style guide
 
 -   Indent using tabs (width 4), not spaces
 -   Lines should generally be kept to 100 characters, except where doing so would seriously decrease readability
--   Objects should be CamelCased and namespaced (`Zotero.FooBar` within the [Zotero XPCOM object](dev/client_coding/javascript_api#the_zotero_object), `ZoteroFooBar` without)
+-   Objects should be CamelCased and namespaced (`Zotero.FooBar` within the [Zotero XPCOM object](dev/client_coding/javascript_api), `ZoteroFooBar` without)
 -   Functions and variables should be lowercase (`Zotero.Date.sqlToDate()`, `var foo = true;`)
 -   Code should comply with JavaScript strict mode, with "use strict"; at the top of files: variables should be initialized before using, etc.
 

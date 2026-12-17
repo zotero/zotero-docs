@@ -12,6 +12,10 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # Least privilege: the build only needs to read the repository.
+    # (The deploy job keeps its own permissions block.)
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,10 +30,8 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      # TEMP: `--strict` is off while we clean up legacy broken-link
-      # warnings inherited from the DokuWiki conversion (~80 at last count,
-      # mostly stale anchors). Re-enable once those are at 0 so any new
-      # broken in-corpus link fails the build.
+      # Not strict: a broken link or anchor must never block a deploy (see
+      # check-links below).
       - run: mkdocs build
 
       - uses: actions/upload-artifact@v4
@@ -38,6 +40,30 @@ jobs:
           name: docs-build
           path: build/
           retention-days: 7
+
+  # `--strict` turns every MkDocs warning (broken in-corpus link, missing
+  # anchor) into an error. This job is deliberately separate from `build`
+  # and NOT a dependency of `deploy`: on a PR it shows up as a failed
+  # check, and on a push to main it fails visibly (red X + notification)
+  # while the site still deploys. A broken anchor only lands a reader at
+  # the top of the right page, which isn't worth holding up a deploy.
+  check-links:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      # Shallow clone is fine: hooks.py only needs full history for the
+      # last-modified dates in the deployed output.
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - run: mkdocs build --strict
 
   deploy:
     needs: build

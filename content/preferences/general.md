@@ -22,6 +22,6 @@ The General preferences pane controls Zotero's user interface, item import setti
 
 ### Groups
 
-By default, when you copy items between your personal My Library and a group library (or between different group libraries), any child notes, snapshots and other stored file attachments, linked URIs (to web pages or other programs), and tags are copied along. You can uncheck "child notes", "child snapshots and imported files", "child links", or "tags" to prevent notes, attachments, links, or tags from being copied. Note that [linked attachments](attaching_files#file_copies_and_links) are not supported in group libraries and will not be copied.
+By default, when you copy items between your personal My Library and a group library (or between different group libraries), any child notes, snapshots and other stored file attachments, linked URIs (to web pages or other programs), and tags are copied along. You can uncheck "child notes", "child snapshots and imported files", "child links", or "tags" to prevent notes, attachments, links, or tags from being copied. Note that [linked attachments](attaching_files#stored_files_and_linked_files) are not supported in group libraries and will not be copied.
 
 

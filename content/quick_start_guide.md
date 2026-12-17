@@ -191,7 +191,7 @@ Zotero uses Citation Style Language (CSL) to properly format citations in many d
 
 [![](/_media/word_integration_tab.png){ width=150 }](word_processor_integration)
 
-Zotero's Word, LibreOffice, and Google Docs plugins allow users to [insert citations](word_processor_integration) directly from their word processing software. This makes citing multiple pages or sources or otherwise customizing citations a breeze. In-text citations, footnotes and endnotes are all supported. With [community-developed plugins](plugins#LaTeX_TeX_and_Plain_Text_Editors), Zotero can also be used with LaTeX, Scrivener, and numerous other writing programs.
+Zotero's Word, LibreOffice, and Google Docs plugins allow users to [insert citations](word_processor_integration) directly from their word processing software. This makes citing multiple pages or sources or otherwise customizing citations a breeze. In-text citations, footnotes and endnotes are all supported. With [community-developed plugins](plugins), Zotero can also be used with LaTeX, Scrivener, and numerous other writing programs.
 
   
   

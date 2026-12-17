@@ -168,7 +168,7 @@ null
 
 ### Document_getDocumentData
 
-Retrieves data string set by [setDocumentData](#setdocumentdata). NOTE: If the document has been converted to the transfer format and the first line of the document reads "ZOTERO_TRANSFER_DOCUMENT", then this method should return "ZOTERO_TRANSFER_DOCUMENT".
+Retrieves data string set by [setDocumentData](#document_setdocumentdata). NOTE: If the document has been converted to the transfer format and the first line of the document reads "ZOTERO_TRANSFER_DOCUMENT", then this method should return "ZOTERO_TRANSFER_DOCUMENT".
 
 #### Parameters
 

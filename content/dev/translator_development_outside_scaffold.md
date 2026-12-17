@@ -28,7 +28,7 @@ To create a separate Zotero development environment,
 2.  install the desired version of Zotero into your Firefox profile. One can install either
     -   [the latest Zotero release](installation)
     -   [a development XPI](dev_builds)
-    -   [from the Zotero code repository](dev/source_code#running_svngit_builds)
+    -   [from the Zotero code repository](dev/source_code)
 
 ## Find or create a translator development environment
 
@@ -52,7 +52,7 @@ TODO: how to get alternate/uplevel versions of translators?
 
 At the highest level, a Zotero translator (for versions >= 2.0) consists of
 
--   a single [metadata block](dev/translators_reference_guide#translator_metadata), usually at the beginning of the file. The most important of its fields is the `translatorID`, which is the global identifier for the translator.
+-   a single [metadata block](dev/translators_reference_guide), usually at the beginning of the file. The most important of its fields is the `translatorID`, which is the global identifier for the translator.
 -   non-metadata code, consisting of
     -   a `detectWeb` function. This must return a string corresponding to a defined Zotero type. For a list of Zotero type names, see the values of the `itemTypes.`\* properties in [this Zotero property list](https://www.zotero.org/trac/browser/extension/branches/2.0/chrome/locale/en-US/zotero/zotero.properties#L240) (or a newer one).
     -   a `doWeb` function. This actually writes an item corresponding to your web resource to your Zotero repository.
@@ -121,4 +121,4 @@ If you have made changes to code outside the metadata block of your translator, 
 
 ## Contribute your translator
 
-Once your translator works on a subset of the sites on which you believe it should work, please [contribute your translator](dev/translator_overview#step_5contribute_your_translator) to the community.
+Once your translator works on a subset of the sites on which you believe it should work, please [contribute your translator](dev/translator_overview#step_5_contribute_your_translator) to the community.

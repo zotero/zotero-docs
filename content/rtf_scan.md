@@ -26,4 +26,4 @@ At the next screen, select the citation style you wish to use and click Continue
 
 It is important to note that, if you selected a citation format which calls for footnotes or endnotes, they will only appear properly if you open the Output File in a full-featured word processor, such as Microsoft Word or LibreOffice.
 
-A more robust version of the RTF Scan feature that reduces the possibility of ambiguous citations and allows more flexibility for including prefixes, suffixes, and locator (page, chapter, verse, etc.) numbers in citations is provided by the [RTF/ODF-Scan for Zotero](plugins#other_programs) plugin. This plugin requires LibreOffice for use.
+A more robust version of the RTF Scan feature that reduces the possibility of ambiguous citations and allows more flexibility for including prefixes, suffixes, and locator (page, chapter, verse, etc.) numbers in citations is provided by the [RTF/ODF-Scan for Zotero](plugins) plugin. This plugin requires LibreOffice for use.
