@@ -19,7 +19,7 @@ Note that, if you rely on manual installation, you may run into problems later d
 4.  Open a new File Explorer window and paste the Startup folder path into the address bar. You should now have two folders open: the "install" folder containing Zotero.dotm and the Word startup folder.
 5.  Close Word.
 6.  Copy the Zotero.dotm file from "install" to your Word Startup folder. (Be sure to copy the file rather than moving it. If dragging, hold down Ctrl.)
-7.   Restart Word to begin using the plugin.
+7.  Start Word to begin using the plugin.
 
 ## Word for Mac
 
