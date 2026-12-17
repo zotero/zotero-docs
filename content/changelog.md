@@ -11,6 +11,17 @@ Changes in released versions of Zotero 10.0 are documented on this page. To foll
 ## Changes in 10.0.10 (December 4, 2026)
 
 - [Security] Fixed multiple security issues
+  - Fixed possible script execution in notes from malicious citation data
+  - Don't perform `zotero://` actions from embedded resources (e.g., images in notes)
+  - Don't launch executable attachments, including from `zotero://open` links, and ask before opening other files from links in group libraries
+  - Don't launch executable or remote files from `file:` links in notes and documents, and ask before opening other files from links in documents and group-library notes
+  - Fixed possible script execution in notes from dropped or pasted content
+  - Don't let automatically installed styles (e.g., styles named in documents) replace installed styles, and trust only zotero.org/styles/ URLs for styles named in documents
+  - Ask before an in-app web request installs a style from a site other than zotero.org/styles/
+  - Don't open `chrome:` and `resource:` links from notes and documents
+  - Import embedded note images only from HTTP(S) and data: URLs
+  - Fixed escaping of quotes in URLs and DOIs in formatted citations
+  - Don't allow cross-origin requests to the connector server from www.zotero.org
 - [Mac] Fixed Connector saves and local API stopping after an automatic update with no windows open
 - Fixed new item sometimes appearing twice at the top of the items list
 - Fixed file drops into blank space in Unfiled Items (since 10.0)
@@ -30,6 +41,8 @@ Changes in released versions of Zotero 10.0 are documented on this page. To foll
   - Fixed import offered from Word doing nothing if Mendeley data hadn't been imported before
   - Don't import notebooks when relinking citations
 - Miscellaneous other bug fixes
+
+*Thanks to Marie-Jean Thoraval for reporting several of the security issues fixed in this release.*
 
 ## Changes in 10.0.9 (November 10, 2026)
 
