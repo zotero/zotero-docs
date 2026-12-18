@@ -11,17 +11,17 @@ Changes in released versions of Zotero 10.0 are documented on this page. To foll
 ## Changes in 10.0.10 (December 4, 2026)
 
 - [Security] Fixed multiple security issues
-  - Fixed possible script execution in notes from malicious citation data
-  - Don't perform `zotero://` actions from embedded resources (e.g., images in notes)
-  - Don't launch executable attachments, including from `zotero://open` links, and ask before opening other files from links in group libraries
-  - Don't launch executable or remote files from `file:` links in notes and documents, and ask before opening other files from links in documents and group-library notes
-  - Fixed possible script execution in notes from dropped or pasted content
-  - Don't let automatically installed styles (e.g., styles named in documents) replace installed styles, and trust only zotero.org/styles/ URLs for styles named in documents
-  - Ask before an in-app web request installs a style from a site other than zotero.org/styles/
-  - Don't open `chrome:` and `resource:` links from notes and documents
-  - Import embedded note images only from HTTP(S) and data: URLs
-  - Fixed escaping of quotes in URLs and DOIs in formatted citations
-  - Don't allow cross-origin requests to the connector server from www.zotero.org
+    - Fixed possible script execution in notes from malicious citation data
+    - Don't perform `zotero://` actions from embedded resources (e.g., images in notes)
+    - Don't launch executable attachments, including from `zotero://open` links, and ask before opening other files from links in group libraries
+    - Don't launch executable or remote files from `file:` links in notes and documents, and ask before opening other files from links in documents and group-library notes
+    - Fixed possible script execution in notes from dropped or pasted content
+    - Don't let automatically installed styles (e.g., styles named in documents) replace installed styles, and trust only zotero.org/styles/ URLs for styles named in documents
+    - Ask before an in-app web request installs a style from a site other than zotero.org/styles/
+    - Don't open `chrome:` and `resource:` links from notes and documents
+    - Import embedded note images only from HTTP(S) and data: URLs
+    - Fixed escaping of quotes in URLs and DOIs in formatted citations
+    - Don't allow cross-origin requests to the connector server from www.zotero.org
 - [Mac] Fixed Connector saves and local API stopping after an automatic update with no windows open
 - Fixed new item sometimes appearing twice at the top of the items list
 - Fixed file drops into blank space in Unfiled Items (since 10.0)
@@ -34,12 +34,12 @@ Changes in released versions of Zotero 10.0 are documented on this page. To foll
 - Fixed "Don't show again for 30 days" in warning for outdated word processor plugin
 - Trim whitespace from WebDAV username
 - Conflict resolution window
-  - Fixed unreadable annotations in dark mode
-  - Fixed headings not scaling with font size
+    - Fixed unreadable annotations in dark mode
+    - Fixed headings not scaling with font size
 - Mendeley import fixes
-  - Fixed import possibly erasing the selected collection
-  - Fixed import offered from Word doing nothing if Mendeley data hadn't been imported before
-  - Don't import notebooks when relinking citations
+    - Fixed import possibly erasing the selected collection
+    - Fixed import offered from Word doing nothing if Mendeley data hadn't been imported before
+    - Don't import notebooks when relinking citations
 - Miscellaneous other bug fixes
 
 *Thanks to Marie-Jean Thoraval for reporting several of the security issues fixed in this release.*
@@ -58,8 +58,8 @@ Changes in released versions of Zotero 10.0 are documented on this page. To foll
 - [Mac] Support Word split view
 - [Windows] Fixed attachment drag to Outlook or Word inserting text instead of the file
 - Reader fixes
-  - Improved ink annotation rendering performance
-  - Fixed lag when dragging annotations in large PDFs with the annotations sidebar open
+    - Improved ink annotation rendering performance
+    - Fixed lag when dragging annotations in large PDFs with the annotations sidebar open
 - Miscellaneous other bug fixes
 
 ## Changes in 10.0.7 (October 29, 2026)
@@ -71,9 +71,9 @@ Changes in released versions of Zotero 10.0 are documented on this page. To foll
 - [Word for Windows] Fixed "Object has been deleted" error when importing document from another word processor
 - Allow hiding warning about an inaccessible system keystore for 30 days when attempting to migrate sync credentials
 - Plugin-related fixes
-  - Fixed startup sync possibly hanging on "Waiting for other operations to finish" with certain plugins installed
-  - Fixed blank reader tab due to plugin creating invalid custom theme
-  - Prevent plugins from writing invalid settings that break syncing, and ignore existing ones
+    - Fixed startup sync possibly hanging on "Waiting for other operations to finish" with certain plugins installed
+    - Fixed blank reader tab due to plugin creating invalid custom theme
+    - Prevent plugins from writing invalid settings that break syncing, and ignore existing ones
 - Miscellaneous other bug fixes
 
 ## Changes in 10.0.6 (October 7, 2026)
@@ -120,14 +120,14 @@ Changes in released versions of Zotero 10.0 are documented on this page. To foll
 - [Windows] Fixed dragging attachments to File Explorer (since 10.0)
 - Fixed sync errors due to non-ASCII characters in credentials (since 10.0)
 - Read Aloud fixes
-  - Fixed Read Aloud not starting on some Linux systems 
-  - Preserve horizontal focus during Read Aloud
-  - Split sentences followed by footnote markers
+    - Fixed Read Aloud not starting on some Linux systems 
+    - Preserve horizontal focus during Read Aloud
+    - Split sentences followed by footnote markers
 - Reading Mode fixes
-  - Fixed back/forward buttons
-  - Fixed page navigation
-  - Fixed highlights covering the whole paragraph for sentences containing italics
-  - Prevent auto-scrolling after a manual scroll when using Read Aloud
+    - Fixed back/forward buttons
+    - Fixed page navigation
+    - Fixed highlights covering the whole paragraph for sentences containing italics
+    - Prevent auto-scrolling after a manual scroll when using Read Aloud
 - Fixed error using CSL 0.8 styles (since 8.0)
 - Fixed "false" appearing in Added By/Modified By columns for trashed collections
 - [Security] Updated Mozilla platform to 140.15.0esr
