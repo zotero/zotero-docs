@@ -12,36 +12,44 @@ Using another word processor? Zotero also integrates with [Word](word_processor_
 
 The Zotero Connector adds a Zotero menu to the Google Docs interface:
 
-![google-docs-menu.png](/_media/google-docs-menu.png){ width=400 }
+![Zotero menu in Google Docs](/images/google_docs/zotero-menu.png){ width=480 }
 
 It also adds a toolbar button for one-click citing:
 
-![google-docs-toolbar.png](/_media/google-docs-toolbar.png){ width=300 }
+![Zotero toolbar button in Google Docs](/images/google_docs/zotero-toolbar-button.png){ width=290 }
 
 In the Zotero menu, you'll find the following options:
 
 <table>
 <thead>
 <tr class="header">
-<th>Add/Edit Citation</th>
+<th>Add/edit citation…</th>
 <th>Add a new citation or edit an existing citation in your document at the cursor location.</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Add/Edit Bibliography</td>
-<td>Insert a bibliography at the cursor location or edit an existing bibliography.</td>
+<td>Add note…</td>
+<td>Insert a Zotero note at the cursor location.</td>
 </tr>
 <tr class="even">
-<td>Preferences</td>
-<td>Open the Document Preferences window, e.g. to change the citation style.</td>
+<td>Add/edit bibliography</td>
+<td>Insert a bibliography at the cursor location or edit an existing bibliography.</td>
 </tr>
 <tr class="odd">
+<td>Document preferences…</td>
+<td>Open the Document Preferences window, e.g. to change the citation style.</td>
+</tr>
+<tr class="even">
 <td>Refresh</td>
 <td>Refresh all citations and the bibliography, updating any item metadata that has changed in your Zotero library.</td>
 </tr>
+<tr class="odd">
+<td>Switch word processors…</td>
+<td><a href="/kb/moving_documents_between_word_processors">Move the document to Word or LibreOffice</a> while keeping citations active.</td>
+</tr>
 <tr class="even">
-<td>Unlink Citations</td>
+<td>Unlink citations…</td>
 <td>Unlink Zotero citations in the document by removing the field codes. This prevents any further automatic updates of the citations and bibliographies.<br />
 Note that removing field codes is <strong>irreversible</strong> and should usually only be done in a final copy of your document.</td>
 </tr>
@@ -62,7 +70,7 @@ Once you've authorized the plugin to access your document, you can begin inserti
 
 ## Citing
 
-You can begin citing by clicking the ![](/_media/zotero-z-16px-offline.png){ width=16 } ("Add/Edit Zotero Citation") button in the Google Docs toolbar or by selecting "Add/Edit Citation" from the Zotero menu, both of which will bring up the citation dialog.
+You can begin citing by clicking the ![](/images/google_docs/zotero-z-gray.svg){ width=16 } ("Add/edit Zotero citation") button in the Google Docs toolbar or by selecting "Add/edit citation" from the Zotero menu, both of which will bring up the citation dialog.
 
 The citation dialog is used to select items from your Zotero library and create a citation.
 
@@ -78,9 +86,9 @@ In the citation dialog, you can click on the bubble for a cited item and then cl
 
 ## Bibliography
 
-Clicking the “Add/Edit Bibliography” menu option inserts a bibliography at the cursor location.
+Clicking the “Add/edit bibliography” menu option inserts a bibliography at the cursor location.
 
-You can edit which items appear in the bibliography by clicking the “Add/Edit Bibliography” button again, which will open the bibliography editor. See [Editing the Bibliography](#editing_the_bibliography) below for more info. Manual edits made to the bibliography in the document will be overwritten the next time Zotero refreshes the document.
+You can edit which items appear in the bibliography by clicking the “Add/edit bibliography” button again, which will open the bibliography editor. See [Editing the Bibliography](#editing_the_bibliography) below for more info. Manual edits made to the bibliography in the document will be overwritten the next time Zotero refreshes the document.
 
 ## Collaboration
 
@@ -106,7 +114,7 @@ The "Document Preferences" window lets you set the following document-specific p
 
 ## Saving for Publication
 
-When you're ready to submit your document, use File → "Make a copy…" and, in the new document, use Zotero → "Unlink Citations" to convert the citations and bibliography to plain text. You can then download that second document (e.g., as a PDF), while keeping active citations in the original document in case you need to make further changes. Zotero will prompt you to create a copy if you try to download your original document.
+When you're ready to submit your document, use File → "Make a copy…" and, in the new document, use Zotero → "Unlink citations" to convert the citations and bibliography to plain text. You can then download that second document (e.g., as a PDF), while keeping active citations in the original document in case you need to make further changes. Zotero will prompt you to create a copy if you try to download your original document.
 
 ## Customizing Cites
 
@@ -114,7 +122,7 @@ Citations can be customized in various ways.
 
 If a citation is simply incorrect or missing data, start by making sure that the item metadata in Zotero is correct and complete, and then click Refresh in the plugin to update your document with any changes.
 
-Other customizations can be made via the citation dialog. Click an existing citation in your document and click Add/Edit Citation to open the citation dialog, and then click the citation bubble to open the cite options window, where you can make the following changes.
+Other customizations can be made via the citation dialog. Click an existing citation in your document and click Add/edit citation to open the citation dialog, and then click the citation bubble to open the cite options window, where you can make the following changes.
 
 ![Cite options for a citation bubble](/images/word_integration/citation-dialog-cite-options.png){ .align-center width=620 }
 
@@ -152,7 +160,7 @@ Some citation styles require that items within one in-text citations are ordered
 
 ## Editing the Bibliography
 
-After you've inserted the bibliography using the “Add/Edit Bibliography” option, select it again to open the Edit Bibliography window.
+After you've inserted the bibliography using the “Add/edit bibliography” option, select it again to open the Edit Bibliography window.
 
 ![](/_media/word_processor_edit_bibliography.png){ .align-right width=700 }
 
@@ -160,7 +168,7 @@ In this window, you can add uncited sources to your bibliography (e.g., items in
 
 While it is also possible to edit the text or formatting of bibliography references in this window, doing so is discouraged. References edited here will not be automatically updated by Zotero if you change the data in your library.
 
-If you need to edit items in your bibliography, it is best to do this as a final step before submitting the document. First, make a copy of the document. Then, in the copy, use the "Unlink Citations" menu option to disconnect your document from Zotero and convert all citations and the bibliography to regular text. Finally, make your adjustments to the bibliography text.
+If you need to edit items in your bibliography, it is best to do this as a final step before submitting the document. First, make a copy of the document. Then, in the copy, use the "Unlink citations" menu option to disconnect your document from Zotero and convert all citations and the bibliography to regular text. Finally, make your adjustments to the bibliography text.
 
 This process can be used for a variety of minor modifications to the bibliography, including:
 
@@ -204,11 +212,11 @@ In some browsers, you may need to give the Zotero Connector permission to run. W
 
 If it's still not working, try in a new browser profile (e.g., a new Chrome profile) or in a different browser.
 
-### Citation dialog doesn't appear after clicking Add/Edit Citation
+### Citation dialog doesn't appear after clicking Add/edit citation
 
-If you can open the Zotero menu but the citation dialog doesn't appear after you click Add/Edit Citation, make sure that a dialog isn't appearing behind your other browser or Zotero windows.
+If you can open the Zotero menu but the citation dialog doesn't appear after you click Add/edit citation, make sure that a dialog isn't appearing behind your other browser or Zotero windows.
 
-If you're sure that's not the problem, generate a [Debug ID](debug_output) for reloading Google Docs and clicking Add/Edit Citation and post it to the Zotero Forums along with a description of the problem.
+If you're sure that's not the problem, generate a [Debug ID](debug_output) for reloading Google Docs and clicking Add/edit citation and post it to the Zotero Forums along with a description of the problem.
 
 ### Unlinked Citations
 
