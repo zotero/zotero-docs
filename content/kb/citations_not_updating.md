@@ -14,11 +14,11 @@ If you still have active citations (e.g., highlighted in gray when you click on 
 
 Click the citation and click Add/Edit Citation. If you edited the citation, Zotero will notify you that the citation was modified and give you the option to reset it, after which the citation will update automatically. You should generally avoid manual edits in the document and [customize the citation](word_processor_plugin_usage#customizing_cites) to add page numbers, prefixes, etc.
 
-If the citation hasn't been modified, the citation dialog will open with the citation shown. To check whether the citation is still linked to your library, click the blue bubble and look for the "Open in My Library [or the group library name]" button in the popup:
+If the citation hasn't been modified, the citation dialog will open with the citation shown. To check whether the citation is still linked to your library, click the bubble and look for the "Show in Library" button in the popup:
 
-![citation-dialog-affixes-5.png](/_media/word_integration/citation-dialog-affixes-5.png){ width=350 }
+![Cite options for a citation bubble](/images/word_integration/citation-dialog-cite-options.png){ .align-center width=620 }
 
-If the "Open in…" button doesn't appear, the citation isn't linked to any of your Zotero libraries and Zotero is using the item metadata embedded in the document to generate the citation and bibliography entry. You will need to delete the citation from your document and reinsert it, being sure to select from the library section of the citation dialog search results rather than from the Cited section.
+If the "Show in Library" button doesn't appear, the citation isn't linked to any of your Zotero libraries and Zotero is using the item metadata embedded in the document to generate the citation and bibliography entry. You will need to delete the citation from your document and reinsert it, being sure to select from the library section of the citation dialog search results rather than from the Cited section.
 
 Citations can become orphaned for a number of reasons:
 

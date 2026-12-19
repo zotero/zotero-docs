@@ -47,7 +47,7 @@ You can begin citing with Zotero by clicking the "Add/Edit Citation" (![zotero-t
 
 The citation dialog is used to select items from your Zotero library, and create a citation.
 
-![citation-dialog-select-5.png](/_media/word_integration/citation-dialog-select-5.png){ .align-right width=294 }
+![Citation dialog with search results](/images/word_integration/citation-dialog-search.png){ .align-center width=620 }
 
 Start typing part of a title, the last names of one or more authors, and/or a year in the dialog box. Matching items will instantly appear below the dialog box.
 
@@ -55,7 +55,7 @@ Matching items will be shown for each library in your Zotero database (My Librar
 
 Select an item by clicking on it or by pressing Enter/Return when it is highlighted. The item will appear in the dialog box in a shaded bubble. Press Enter/Return again to insert the citation and close the Add Citation box.
 
-In the Add Citation dialog box, you can click on the bubble for a cited item, then click "Open in My Library (or the Group Library's name)" to view the item in Zotero. Items that are orphaned (not connected to any items in your Zotero database) will not have an "Open in My Library" button. Orphaned items can exist if they were inserted by a collaborator from their My Library or a group you don't have access to or if you they were deleted from your Zotero library.
+In the citation dialog, you can click on the bubble for a cited item, then click "Show in Library" to view the item in Zotero. Items that are orphaned (not connected to any items in your Zotero database) will not have a "Show in Library" button. Orphaned items can exist if they were inserted by a collaborator from their My Library or a group you don't have access to or if you they were deleted from your Zotero library.
 
 ## Bibliography
 
@@ -88,9 +88,9 @@ If a citation is simply incorrect or missing data, start by making sure that the
 
 Other customizations can be made via the citation dialog. Click an existing citation in your document and click Add/Edit Citation to open the citation dialog, and then click the citation bubble to open the cite options window, where you can make the following changes.
 
-##### Page and Other Locators
+![Cite options for a citation bubble](/images/word_integration/citation-dialog-cite-options.png){ .align-center width=620 }
 
-![citation-dialog-affixes-5.png](/_media/word_integration/citation-dialog-affixes-5.png){ .align-right width=350 }
+##### Page and Other Locators
 
 In some cases you want to cite a certain part of an item, e.g. a certain page, page range or volume. This additional cite-specific information (e.g. "pp. 4-7" in the cite "Doe et al. 2001, p. 4-7") is called the "locator".
 
@@ -112,19 +112,15 @@ With author-date styles, authors are often moved into the text and omitted from 
 
 #### Citations with Multiple Cited Items
 
-![citation-dialog-select-multiple-5.png](/_media/word_integration/citation-dialog-select-multiple-5.png){ .align-right width=300 }
+![Citation dialog with two cited items](/images/word_integration/citation-dialog-multiple.png){ .align-center width=620 }
 
 To create a citation containing multiple cites (e.g., "[2,4-6]" for numeric styles or "(Smith 1776, Schumpeter 1962)" for author-date styles), add them one after the other in the Add Citation box. After selecting the first item, don't press Enter/Return, but type the author, title, or year of the next item.
 
-![citation-dialog-options-5.png](/_media/word_integration/citation-dialog-options-5.png){ .align-right width=300 }
+![Citation Settings popup](/images/word_integration/citation-dialog-settings.png){ .align-center width=620 }
 
 Some citation styles require that items within one in-text citations are ordered either alphabetically (e.g., "(Doe 2000, Grey 1994, Smith 2008)") or chronologically ("(Grey 1994, Doe 2000, Smith 2008)"). Zotero will follow these sort rules automatically.
 
--   To disable automatic sorting of the cites in the citation, drag the citations to rearrange them in the Add Citation box. You can also click the "Z" icon on the left side of the Add Citation box and uncheck the "Keep Sources Sorted" option. *This option only appears for citation styles that specify a sort order for citations.* To restore automatic sorting, re-check the "Keep Sources Sorted" option.
-
-#### Switching to the "Classic View"
-
-You can switch to the ["Classic View"](word_processor_plugin_usage_classic) citation dialog by clicking the "Z" icon on the left side of the Add Citation box, and selecting "Classic View". To permanently switch to the classic view check the "Use classic Add Citation view" checkbox in the [Cite](preferences/cite) pane of Zotero [preferences](preferences).
+-   To disable automatic sorting of the cites in the citation, drag the citations to rearrange them in the Add Citation box. You can also click the settings button (the sliders icon at the bottom right of the citation dialog) and uncheck "Keep sources sorted". *This option only appears for citation styles that specify a sort order for citations.* To restore automatic sorting, re-check "Keep sources sorted".
 
 ## Editing the Bibliography
 
