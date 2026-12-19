@@ -92,7 +92,7 @@ When working collaboratively on a document, you and your coauthors should avoid 
 
 ## Document Preferences
 
-![Zotero Document Preferences in Google Docs](/_media/gdocs_document_preferences.png){ .align-right width=370 }
+![Zotero Document Preferences in Google Docs](/images/google_docs/document-preferences.png){ .align-right width=400 }
 
 The "Document Preferences" window lets you set the following document-specific preferences:
 

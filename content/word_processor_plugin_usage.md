@@ -69,17 +69,17 @@ In the rare case that you want to add items to the bibliography that you haven't
 
 ## Document Preferences
 
-![document-preferences-5-0.png](/_media/word_integration/document-preferences-5-0.png){ .align-right width=370 }
+![Zotero Document Preferences](/images/word_integration/document-preferences.png){ .align-right width=400 }
 
 The "Document Preferences" window lets you set the following document-specific preferences:
 
 1.  The [citation style](styles).
 2.  The language to use to format citations and bibliography.
-3.  For note-based styles (e.g., "Chicago Manual of Style (Note)"), whether citations are inserted in footnotes or endnotes.
+3.  For note-based styles (e.g., "Chicago Manual of Style 18th edition (notes and bibliography)"), whether citations are inserted in footnotes or endnotes.
     -   Note that Word, not Zotero, controls the style and format of footnotes and endnotes.
-4.  Whether to store citations as **Fields** or **Bookmarks**.
-    -   Unless you need to collaborate with colleagues using LibreOffice, you should always choose Fields.
-5.  For styles that abbreviate journal titles (e.g., "Nature"), whether to use the **MEDLINE** abbreviations list to abbreviate titles.
+4.  Under Advanced Options, whether to store citations as bookmarks ("Store citation as bookmarks"). This option isn't available for note-based styles.
+    -   Unless you need to collaborate with colleagues using LibreOffice, you should leave this unchecked so that citations are stored as fields.
+5.  Under Advanced Options, for styles that abbreviate journal titles (e.g., "Nature"), whether to use the **MEDLINE** abbreviations list to abbreviate titles.
     -   If this option is selected (the default), the contents of the "Journal Abbr" field in Zotero will be ignored.
 
 <div style="clear: both;"></div>
