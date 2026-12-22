@@ -2,7 +2,7 @@
 
 Changes in released versions of Zotero 11 are documented on this page. To follow development, see the [commit log on GitHub](https://github.com/zotero/zotero/commits/). More recent changes may be available in a [beta build](beta_builds).
 
-## Changes in 11.0
+## Changes in 11.0 (December 21, 2026)
 
 **See the [Zotero 11 announcement](/blog/zotero-11) for more details.**
 
