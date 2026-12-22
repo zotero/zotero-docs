@@ -19,7 +19,6 @@ Beta versions of Zotero are currently built from the development line for Zotero
 -   [Windows 32-bit ZIP](/download/client/dl?platform=win32-zip&channel=beta)
 -   [Linux 64-bit](/download/client/dl?platform=linux-x86_64&channel=beta)
 -   [Linux ARM64](/download/client/dl?platform=linux-arm64&channel=beta)
--   [Linux 32-bit](/download/client/dl?platform=linux-i686&channel=beta)
 
 Beta versions will update automatically. You can update to the latest version at any time via Help → Check for Updates.
 
