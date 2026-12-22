@@ -11,11 +11,11 @@ Changes in released versions of Zotero 11 are documented on this page. To follow
     - Open multiple library tabs, each showing its own collection, search, and item selection (File → New Library Tab)
     - Drag tabs between windows, or drag them out of the tab bar to open them in a new window
     - Opening a PDF or note in a new window opens a full main window
-    - Reopen Closed Tab (Cmd/Ctrl-Shift-T) can also reopen a closed window with all of its tabs
+    - Tabs can now be pinned, and the library tab of the first window is pinned by default
     - Each window keeps its own item pane sections, quick search mode, and item tree columns
-    - Any tab can now be pinned, and the library tab of the first window is pinned by default
     - Drag items and collections onto a tab to switch to it, or drag them onto the tab bar to open them in a new tab
     - Shift-click the Advanced Search button to open the search in a new window
+    - Reopen Closed Tab (Cmd/Ctrl-Shift-T) now also reopens a closed window with all of its tabs
     - New settings section General → Tabs and Windows
 - **Search syntax in the quick search bar**
     - Type conditions directly into the search bar, either written out (`creator is smith and (tag is foo or bar)`) or with prefixes (`crispr by:smith after:2020 tag:"to read"`), with recognized conditions highlighted as you type
