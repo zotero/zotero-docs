@@ -9,7 +9,8 @@ tags:
 
 -   macOS 10.15 or later
 -   Windows 10 or later
--   Linux (same library requirements as [Firefox 140](https://www.firefox.com/en-US/firefox/140.0/system-requirements/#gnulinux))
+-   Linux, 64-bit only (same library requirements as [Firefox 153](https://www.firefox.com/en-US/firefox/153.0/system-requirements/#gnulinux))
+    -   Zotero 10 was the last version to support 32-bit Linux and [can still be downloaded](/download/client/dl?channel=release&platform=linux-i686).
 
 ## Zotero Connector
 
