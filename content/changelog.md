@@ -17,7 +17,7 @@ Changes in released versions of Zotero 11 are documented on this page. To follow
     - Drag items and collections onto a tab to switch to it, or drag them onto the tab bar to open them in a new tab
     - Shift-click the Advanced Search button to open the search in a new window
     - New settings section General → Tabs and Windows
-- **Search syntax in the quick-search bar**
+- **Search syntax in the quick search bar**
     - Type conditions directly into the search bar, either written out (`creator is smith and (tag is foo or bar)`) or with prefixes (`crispr by:smith after:2020 tag:"to read"`), with recognized conditions highlighted as you type
     - Autocomplete for condition names, item types, creators, and tags
     - Date and count ranges ("year:1970-2000", "added between 2024-02 and 2024-06", "number of tags between 2 and 5")
