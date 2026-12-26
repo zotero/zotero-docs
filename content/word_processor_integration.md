@@ -9,10 +9,10 @@ To get started with these plugins, see the following pages:
 -   [Using Zotero with Google Docs](google_docs)
 -   [Troubleshooting](word_processor_plugin_troubleshooting)
 
-[Third-party plugins](plugins#word_processor_and_writing_integration) are also available for integrating Zotero with other word processors and writing systems.
+[Third-party plugins](plugins) are also available for integrating Zotero with other word processors and writing systems.
 
 ## Plugin Installation
 
-The word processor plugins are bundled with Zotero and should be installed automatically for each [supported word processor](system_requirements#word_processors) on your computer when you first start Zotero.
+The word processor plugins are bundled with Zotero and should be installed automatically for each [supported word processor](system_requirements#word_processor_plugins) on your computer when you first start Zotero.
 
 You can reinstall the plugins later from the Cite -> Word Processor Plugins pane of the Zotero preferences. If you're having trouble, see [Manually Installing the Zotero Word Processor Plugin](word_processor_plugin_manual_installation) or [Word Processor Plugin Troubleshooting](word_processor_plugin_troubleshooting).

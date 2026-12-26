@@ -28,7 +28,7 @@ To speed things up, type a quotation mark `"` mark at the beginning of the searc
 
 ## Advanced Search
 
-Advanced searches offer more and finer control than quick searches, and allow you to make [#saved searches](#saved searches).
+Advanced searches offer more and finer control than quick searches, and allow you to make [#saved searches](#saved_searches).
 
 ### Running an Advanced Search
 

@@ -30,7 +30,7 @@ See [Data Syncing](sync#data_syncing) for more information.
 
 -   **Sync attachment files in My Library using:** Enable/disable file syncing for your personal Zotero library.
     -   **Zotero:**
-        -   Sync file attachments using [Zotero File Storage](sync#zotero_file_storage).
+        -   Sync file attachments using [Zotero File Storage](sync#zotero_storage).
     -   **WebDAV:**
         -   Sync file attachments using [WebDAV storage](sync#webdav).
         -   Enter the URL for your WebDAV server (note that `/zotero` is added to the end of the URL automatically), your username, and your password.
@@ -40,7 +40,7 @@ See [Data Syncing](sync#data_syncing) for more information.
 
 -   **Sync attachment files in group libraries using Zotero storage:**
     -   Enable/disable file syncing for your group libraries.
-    -   Only [Zotero File Storage](sync#zotero_file_storage) is supported for group libraries.
+    -   Only [Zotero File Storage](sync#zotero_storage) is supported for group libraries.
 -   **Download files:**
     -   **At sync time:** Download all attachment files not already in your local Zotero file storage on your computer each time Zotero syncs.
     -   **As needed:** Only download attachment files when the user attempts to open the file. Useful for reducing the amount of hard disk space Zotero uses for attachments.

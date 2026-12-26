@@ -12,7 +12,7 @@ This page provides a brief summary of changes and may not be comprehensive. See 
 -   New: [API versioning](dev/server_api/v2/read_requests#api_versioning)
 -   New: [Conditional read support](dev/server_api/v2/read_requests#caching)
 -   New: [Multi-object modification](dev/server_api/v2/write_requests#updating_multiple_objects) and [multi-object deletion](dev/server_api/v2/write_requests#deleting_multiple_items)
--   New: [Delta writes](dev/server_api/v2/write_requests#partial_item_updating_patch)
+-   New: [Delta writes](dev/server_api/v2/write_requests#partial-item_updating_patch)
 -   Saved search metadata is now available via the API. It is not currently possible to retrieve the results of saved searches via the API.
 -   Related items and relations are now available in the `relations` property of item JSON. Currently, only the RDF predicates used by Zotero itself are available.
 -   Object ETags have been replaced by [library/object versions](dev/server_api/v2/syncing#version_numbers). `If-Match` has been replaced by `If-Unmodified-Since-Version` and JSON version properties.

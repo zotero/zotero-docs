@@ -26,7 +26,7 @@ If you right-click on a collection or Saved Search in Zotero's left pane, then c
 
 ### Customizing Reports
 
-It's not currently possible to customize which fields are included in Reports within Zotero itself, but there are [third-party options](plugins#zotero_reports) for doing so.
+It's not currently possible to customize which fields are included in Reports within Zotero itself, but there are [third-party options](plugins) for doing so.
 
 ### Uses For Reports
 

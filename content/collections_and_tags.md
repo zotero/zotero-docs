@@ -153,6 +153,6 @@ Up to 9 tags can be assigned colors and numbers. For further documentation see [
 
 ![tag_actions_menu.png](/_media/tag_actions_menu.png){ .align-right width=400 }
 
-When items are saved to a Zotero library [from the web](adding_items_to_zotero#web_translators), tags are sometimes automatically added to items. For example, OPAC library catalogs provide subject headings for their records, which are saved as Zotero tags. Automatic tags behave the same as manually added tags but are marked by a red icon in the "Tags" tab of the right-hand Zotero pane (versus the blue icon for regular tags).
+When items are saved to a Zotero library [from the web](adding_items_to_zotero#via_your_web_browser), tags are sometimes automatically added to items. For example, OPAC library catalogs provide subject headings for their records, which are saved as Zotero tags. Automatic tags behave the same as manually added tags but are marked by a red icon in the "Tags" tab of the right-hand Zotero pane (versus the blue icon for regular tags).
 
 Automatic tags can be hidden from the tag selector by clicking the multi-color button in the lower-right corner of the tag selector and unchecking "Show Automatic". You can delete all automatic tags from a library by clicking "Delete Automatic Tags in This Library". To prevent Zotero from adding automatic tags, uncheck "Automatically tag items with keywords and subject headings" in the [General](preferences/general) pane of Zotero preferences.
