@@ -2,6 +2,17 @@
 
 Changes in released versions of Zotero 11 are documented on this page. To follow development, see the [commit log on GitHub](https://github.com/zotero/zotero/commits/). More recent changes may be available in a [beta build](beta_builds).
 
+## Changes in 11.0.1 (December 30, 2026)
+
+- [Security] Fixed multiple security issues
+- Fixed author-date citations showing the full date for dates without leading zeros (e.g., "2010-8-1") (since 11.0)
+- [Mac] Fixed extra spaces in Word citations inserted after punctuation (since 11.0)
+- [Windows/Linux] Fixed empty squares next to menu items without icons (since 11.0)
+- [Mac] Fixed icons appearing in context menus (since 11.0)
+- [Mac] Fixed scrollbar covering close buttons in tabs menu
+- [Mac/Linux] Fixed `file:` links to folders not opening
+- [Windows] Fixed some `file:` links to network locations in notes and the reader being blocked
+
 ## Changes in 11.0 (December 21, 2026)
 
 **See the [Zotero 11 announcement](/blog/zotero-11) for more details.**
