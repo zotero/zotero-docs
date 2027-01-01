@@ -32,6 +32,24 @@ Zotero should then appear either in your launcher or in the applications list wh
 
 You may need to re-run `set_launcher_icon` after certain Zotero updates. If something isn't working, it may help to remove the current symlink (`~/.local/share/applications/zotero.desktop`), wait a few seconds for Zotero to disappear from the launcher, and recreate it.
 
+##### Quick Install (no sudo)
+
+To install Zotero for your user without administrator (sudo) access, run the install script in a terminal (works in bash, zsh, and fish):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/zotero/zotero/main/install.sh | sh
+```
+
+This downloads the official tarball and installs it to `~/.local/opt/zotero`, links the `zotero` command into `~/.local/bin`, and adds a desktop entry at `~/.local/share/applications/zotero.desktop`.
+
+Re-run the command to upgrade. To uninstall (your library in `~/Zotero` is kept):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/zotero/zotero/main/install.sh | sh -s -- --uninstall
+```
+
+Run with `--help` to see all options (`--version`, `--dir`, `--uninstall`).
+
 ##### Debian/Ubuntu-based Distros
 
 A longtime community member maintains [zotero-deb](https://github.com/retorquere/zotero-deb), a lightweight wrapper for the official tarball that uses `apt` for installation and updates. If you're not comfortable installing tarballs or are having trouble following the above instructions, this is what we recommend using.
